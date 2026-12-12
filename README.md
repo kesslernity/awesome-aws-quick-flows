@@ -65,6 +65,14 @@ Each flow also has a short "Before you run it" note. It takes ten seconds to rea
 - **A flow sees what you see.** It runs as you, with your access. It cannot open anything you cannot open.
 - **The flows that can run every week only read.** The <!-- n-weekly:start -->4<!-- n-weekly:end --> weekly flows here never send or change anything. Their result goes to your Feed in Quick.
 
+## Videos
+
+Three short videos on AWS Quick, under four minutes each. Watch them in order in the [AWS Quick playlist](https://www.youtube.com/playlist?list=PLXC7umP7uZ9M).
+
+- [AWS Quick, explained](https://youtu.be/66Pr2JJ4qv4): what it is, who it's for and what it costs.
+- [Your first useful hour in AWS Quick](https://youtu.be/H0-C6tkqIrA): five real jobs, using the free prompts.
+- [AWS Quick Flows: a test run takes real actions](https://youtu.be/j84iLaOHRvw): building flows that only read first, then flows that wait for your yes.
+
 ## More from the same author
 
 - [Prompts](https://github.com/kesslernity/awesome-aws-quick-prompts) and [skills](https://github.com/kesslernity/awesome-aws-quick-skills) for AWS Quick
